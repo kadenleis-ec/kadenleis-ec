@@ -5,7 +5,7 @@
     B.S. in Software Engineering at
     <a href="https://www.uwec.edu/">University of Wisconsin–Eau Claire</a>
     <br/>
-    Information Security Analyst at
+    Information Security Engineer at
     <a href="https://www.menards.com/">Menards</a>
   </em>
 </p>
